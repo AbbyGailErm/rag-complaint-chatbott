@@ -1,0 +1,19 @@
+# data
+data/raw/
+data/processed/
+*.parquet
+
+# keep filtered CSV only if it's small enough, otherwise ignore too
+# data/filtered_complaints.csv
+
+# vector stores can be large; commit only if reasonably sized and required
+vector_store/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# os
+.DS_Store
